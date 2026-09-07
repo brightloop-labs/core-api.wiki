@@ -1,0 +1,12 @@
+# Runbook: Database Migrations
+
+## Applying a migration in production
+
+1. Confirm the migration has been reviewed and tested against a staging snapshot.
+2. Take a manual RDS snapshot before applying (see infra repo's `snapshot.tf` for the on-demand snapshot module).
+3. Run `alembic upgrade head` from a bastion host with the prod `DATABASE_URL` set.
+4. Watch the `core-api` error rate dashboard for 15 minutes after the migration completes.
+
+## Rolling back
+
+Alembic migrations in this repo are written to support `alembic downgrade -1`. Only use this for migrations that haven't yet been followed by a dependent code deploy.
