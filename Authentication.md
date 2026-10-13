@@ -1,0 +1,10 @@
+# Authentication
+
+Core API uses short-lived JWT access tokens issued by the identity provider.
+
+| Token | Lifetime | Notes |
+|---|---|---|
+| Access token | 15 minutes | Sent as `Authorization: Bearer` |
+| Refresh token | 7 days | Rotated on every use |
+
+Rate limits are applied per tenant; see `app/middleware/rate_limit.py`.
