@@ -5,3 +5,4 @@ Order state changes are delivered to registered endpoints.
 - Signed with HMAC-SHA256 (`X-BrightLoop-Signature`)
 - Retried with exponential backoff for up to 24 hours
 - Endpoints that fail 50 consecutive deliveries are disabled automatically
+- 2026-11-16: Updated the deployment notes after the last release.
