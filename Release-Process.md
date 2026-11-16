@@ -4,3 +4,4 @@
 2. Tag `vX.Y.Z` on `main`
 3. CI builds the image and publishes the release with the OpenAPI spec and SBOM attached
 4. Promote through **staging** then **production** (requires reviewer approval)
+- 2026-11-16: Documented the new environment variable.
