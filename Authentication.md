@@ -8,3 +8,4 @@ Core API uses short-lived JWT access tokens issued by the identity provider.
 | Refresh token | 7 days | Rotated on every use |
 
 Rate limits are applied per tenant; see `app/middleware/rate_limit.py`.
+- 2026-11-18: Fixed an outdated link to the dashboard.
