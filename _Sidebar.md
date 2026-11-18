@@ -6,3 +6,5 @@
 - [Release process](Release-Process)
 - [Database migrations](Runbook-Database-Migrations)
 - 2026-11-17: Clarified the on-call handover steps.
+
+- 2026-11-18: Fixed an outdated link to the dashboard.
