@@ -12,3 +12,5 @@
 Alembic migrations in this repo are written to support `alembic downgrade -1`. Only use this for migrations that haven't yet been followed by a dependent code deploy.
 
 - 2026-11-19: Fixed an outdated link to the dashboard.
+
+- 2026-11-20: Added a troubleshooting tip for local setup.
