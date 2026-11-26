@@ -12,3 +12,5 @@
 - 2026-11-26: Updated the deployment notes after the last release.
 
 - 2026-11-26: Clarified the on-call handover steps.
+
+- 2026-11-26: Documented the new environment variable.
