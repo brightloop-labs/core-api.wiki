@@ -10,3 +10,5 @@ Order state changes are delivered to registered endpoints.
 - 2026-11-23: Fixed an outdated link to the dashboard.
 
 - 2026-11-24: Fixed an outdated link to the dashboard.
+
+- 2026-11-26: Updated the deployment notes after the last release.
