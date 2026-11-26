@@ -10,3 +10,5 @@
 - 2026-11-18: Fixed an outdated link to the dashboard.
 
 - 2026-11-26: Updated the deployment notes after the last release.
+
+- 2026-11-26: Clarified the on-call handover steps.
