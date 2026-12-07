@@ -5,3 +5,5 @@
 3. CI builds the image and publishes the release with the OpenAPI spec and SBOM attached
 4. Promote through **staging** then **production** (requires reviewer approval)
 - 2026-11-16: Documented the new environment variable.
+
+- 2026-12-07: Fixed an outdated link to the dashboard.
