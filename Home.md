@@ -9,3 +9,5 @@ Internal notes for the core-api service. See the repo README for setup instructi
 - 2026-11-24: Added a troubleshooting tip for local setup.
 
 - 2026-12-07: Updated the deployment notes after the last release.
+
+- 2026-12-09: Clarified the on-call handover steps.
