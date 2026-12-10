@@ -7,3 +7,5 @@
 - 2026-11-16: Documented the new environment variable.
 
 - 2026-12-07: Fixed an outdated link to the dashboard.
+
+- 2026-12-10: Clarified the on-call handover steps.
