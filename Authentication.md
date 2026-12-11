@@ -11,3 +11,5 @@ Rate limits are applied per tenant; see `app/middleware/rate_limit.py`.
 - 2026-11-18: Fixed an outdated link to the dashboard.
 
 - 2026-11-25: Clarified the on-call handover steps.
+
+- 2026-12-11: Updated the deployment notes after the last release.
