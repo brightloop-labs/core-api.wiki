@@ -16,3 +16,5 @@ Alembic migrations in this repo are written to support `alembic downgrade -1`. O
 - 2026-11-20: Added a troubleshooting tip for local setup.
 
 - 2026-11-25: Documented the new environment variable.
+
+- 2026-12-14: Updated the deployment notes after the last release.
