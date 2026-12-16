@@ -18,3 +18,5 @@
 - 2026-12-07: Updated the deployment notes after the last release.
 
 - 2026-12-09: Added a troubleshooting tip for local setup.
+
+- 2026-12-16: Added a troubleshooting tip for local setup.
