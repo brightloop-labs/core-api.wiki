@@ -13,3 +13,5 @@ Internal notes for the core-api service. See the repo README for setup instructi
 - 2026-12-09: Clarified the on-call handover steps.
 
 - 2026-12-11: Updated the deployment notes after the last release.
+
+- 2026-12-16: Fixed an outdated link to the dashboard.
