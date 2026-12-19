@@ -16,3 +16,5 @@ Order state changes are delivered to registered endpoints.
 - 2026-12-05: Updated the deployment notes after the last release.
 
 - 2026-12-14: Added a troubleshooting tip for local setup.
+
+- 2026-12-19: Clarified the on-call handover steps.
