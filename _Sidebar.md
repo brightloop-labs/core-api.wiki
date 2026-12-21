@@ -22,3 +22,5 @@
 - 2026-12-16: Added a troubleshooting tip for local setup.
 
 - 2026-12-16: Clarified the on-call handover steps.
+
+- 2026-12-21: Clarified the on-call handover steps.
