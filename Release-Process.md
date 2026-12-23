@@ -11,3 +11,5 @@
 - 2026-12-10: Clarified the on-call handover steps.
 
 - 2026-12-18: Documented the new environment variable.
+
+- 2026-12-23: Clarified the on-call handover steps.
